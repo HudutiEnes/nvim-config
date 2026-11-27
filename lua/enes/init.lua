@@ -1,0 +1,7 @@
+require("enes.lazy")
+require("enes.utils")
+require("enes.options")
+require("enes.keymaps")
+require("enes.plugins.diagnostics")
+require("enes.plugins.colorscheme")
+--require("enes.theme.amethyst").load()
